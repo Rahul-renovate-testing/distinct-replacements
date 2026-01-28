@@ -1,0 +1,6 @@
+{
+  "packageRules": [{
+    "groupName": "all deps",
+    "matchPackageNames": ["*"]
+  }]
+}
