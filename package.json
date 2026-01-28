@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "axios": "1.13.1",
-    "@material-ui/codemod": "4.0.0"
+    "@mui/codemod": "5.0.0"
   }
 }
